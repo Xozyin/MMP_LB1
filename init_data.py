@@ -1,4 +1,5 @@
-from classes import Equation, TargetFunc
+from classes.TargetFunc import TargetFunc
+from classes.Equation import Equation
 
 def get_data_var1() -> dict:
     # 2X1 - X2 + X3 <= 1
